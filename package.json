@@ -14,11 +14,9 @@
   ],
   "author": "Jyuuroku16",
   "license": "MIT",
-  "dependencies": {
-    "expo-modules-core": "*"
-  },
   "peerDependencies": {
     "expo": "*",
+    "expo-modules-core": "*",
     "react": "*",
     "react-native": "*"
   }
